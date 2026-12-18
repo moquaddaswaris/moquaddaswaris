@@ -10,6 +10,10 @@
   <img src="https://img.shields.io/badge/Portfolio-111111?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
 </a>
 &nbsp;
+<a href="https://leetcode.com/u/moquaddaswaris/" target="_blank">
+  <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" />
+</a>
+&nbsp;
 <a href="mailto:24cd3026@rgipt.ac.in">
   <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
 </a>
@@ -20,10 +24,10 @@
 
 ## About Me
 
-* Pursuing **B.Tech in Computer Science & Design Engineering** at **Rajiv Gandhi Institute of Petroleum Technology (RGIPT)**
-* Building **smart, scalable, and user-focused applications** across **Full-Stack Web**, **Computer Vision**, and **Edge AI**
-* Exploring **Data Science, Machine Learning, Deep Learning, System Design, and Cloud**
-* Grounded in **Data Structures & Algorithms** and **DBMS**, and active in **Open Source**
+- Pursuing **B.Tech in Computer Science & Design Engineering** at **Rajiv Gandhi Institute of Petroleum Technology (RGIPT)**.
+- Building **smart, scalable, and user-centric applications** across **Full-Stack Development, Computer Vision, and Edge AI**.
+- Developing expertise in **Data Science, Machine Learning, Deep Learning, System Design, and Cloud Computing**.
+- Strengthening foundations in **Data Structures & Algorithms, DBMS, and Software Engineering**, while actively contributing to **Open Source**.
 
 ---
 
@@ -67,15 +71,15 @@
 ## Featured Projects
 
 1. **[VisionPark](https://github.com/moquaddaswaris/smart-parking-system)** — Real-time AI smart parking system using YOLO, OpenCV, Next.js, and Raspberry Pi edge deployment
-2. **StitchVilla**
+2. **[StitchVilla](https://github.com/moquaddaswaris/fashion-villa)** — Paperless tailoring shop management platform for customers, measurements, orders, staff workflows, stitching progress, and billing
 3. **[Cinescope](https://github.com/moquaddaswaris/cinescope-movie-recommender)** — Content-based movie recommender powered by TF-IDF, cosine similarity, Flask API, and React / Next.js
 
 <br/>
 
 <div align="center">
 
-<sub>Thanks for stopping by! &mdash; <a href="https://github.com/moquaddaswaris">Moquaddas Tanweer Waris</a></sub>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:764ba2,100:667eea&height=100&section=footer" width="100%" alt="Moquaddas Waris Footer" />
+<a href="https://github.com/moquaddaswaris">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:764ba2,100:667eea&height=140&section=footer&text=Thanks%20for%20stopping%20by!&fontSize=26&fontColor=ffffff&animation=fadeIn&fontAlignY=72" width="100%" alt="Thanks for stopping by!" />
+</a>
 
 </div>
