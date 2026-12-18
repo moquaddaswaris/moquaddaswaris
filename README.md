@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:667eea,100:764ba2&height=180&section=header&text=Moquaddas%20Waris&fontSize=44&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=CS%20%26%20Design%20Engineering%20%40%20RGIPT%20%7C%20Data%20Science%20%26%20AI%20%7C%20Full-Stack%20Developer&descAlignY=58&descSize=15" width="100%" alt="Moquaddas Waris Header" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:667eea,100:764ba2&height=180&section=header&text=Moquaddas%20Waris&fontSize=44&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Data%20Science%20%7C%20Machine%20Learning%20%7C%20Full-Stack%20Developer&descAlignY=58&descSize=16" width="100%" alt="Moquaddas Waris Header" />
 
 <a href="https://www.linkedin.com/in/moquaddaswaris/" target="_blank">
   <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
