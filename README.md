@@ -27,7 +27,7 @@
 - Pursuing **B.Tech in Computer Science & Design Engineering** at **Rajiv Gandhi Institute of Petroleum Technology (RGIPT)**.
 - Building **smart, scalable, and user-centric applications** across **Full-Stack Development, Computer Vision, and Edge AI**.
 - Developing expertise in **Data Science, Machine Learning, Deep Learning, System Design, and Cloud Computing**.
-- Strengthening foundations in **Data Structures & Algorithms, DBMS, and Software Engineering**, while actively contributing to **Open Source**.
+- Strengthening foundations in **Data Structures & Algorithms, DBMS, and Software Engineering**,  **Open Source** contribution.
 
 ---
 
